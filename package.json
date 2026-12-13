@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "wrangler": "4.147.0",
-    "miniflare": "5.20261001.0-alpha"
+    "miniflare": "5.20261208.0"
   },
   "author": "717982176",
   "repository": {
